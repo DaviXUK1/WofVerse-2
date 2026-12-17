@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080704">
+    <title>WOLFVERSE | Control Center</title>
+
+    <link rel="stylesheet" href="src/css/style.css">
+    <script src="src/js/app.js" defer></script>
+</head>
+
+<body>
+
+<div class="hud">
+
+    <header class="top-header">
+       <div class="brand">
+    <img
+        src="src/assets/wolfverse-logo.png"
+        alt="WOLFVERSE"
+        class="brand-logo"
+    >
+</div>
+
+        <div class="system-status">
+            <span class="online-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+        <div class="system-version">WV // 01.0</div>
+    </header>
+
+    <main class="control-grid">
+
+        <section class="side-panel left-panel">
+            <div class="panel-heading">MAIN SYSTEMS <span>01</span></div>
+
+            <button class="module-button" data-module="games">
+                <span>◈</span>
+                <div><strong>GAMES</strong><small>GAME LIBRARY</small></div>
+                <b>↗</b>
+            </button>
+
+            <button class="module-button" data-module="projects">
+                <span>⌘</span>
+                <div><strong>PROJECTS</strong><small>WORKSPACE</small></div>
+                <b>↗</b>
+            </button>
+
+            <button class="module-button" data-module="gallery">
+                <span>▧</span>
+                <div><strong>GALLERY</strong><small>VISUAL DATABASE</small></div>
+                <b>↗</b>
+            </button>
+
+            <button class="module-button" data-module="media">
+                <span>♫</span>
+                <div><strong>MEDIA</strong><small>MEDIA CENTER</small></div>
+                <b>↗</b>
+            </button>
+
+            <div class="panel-heading second-heading">DATA SYSTEMS <span>02</span></div>
+
+            <button class="module-button" data-module="archive">
+                <span>▤</span>
+                <div><strong>ARCHIVE</strong><small>FILE STORAGE</small></div>
+                <b>↗</b>
+            </button>
+
+            <button class="module-button" data-module="settings">
+                <span>⚙</span>
+                <div><strong>SETTINGS</strong><small>SYSTEM CONTROL</small></div>
+                <b>↗</b>
+            </button>
+
+            <div class="mini-panel">
+                <small>SECURITY STATUS</small>
+                <strong><span class="online-dot"></span> PROTECTED</strong>
+                <div class="security-line"></div>
+            </div>
+        </section>
+
+        <section class="center-panel">
+
+            <div class="center-top">
+                <span>CORE INTERFACE</span>
+                <span>WOLFVERSE-CORE</span>
+            </div>
+
+            <div class="reactor-area">
+                <div class="reactor outer-ring">
+                    <div class="ring ring-one"></div>
+                    <div class="ring ring-two"></div>
+                    <div class="ring ring-three"></div>
+
+                    <div class="reactor-center">
+                        <img
+    src="src/assets/caveira LNDS.png"
+    alt="WOLFVERSE"
+    class="core-logo"
+>
+                        <small>WOLFVERSE</small>
+                        <span>CORE ACTIVE</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="core-information">
+                <div>
+                    <small>SYSTEM</small>
+                    <strong>OPERATIONAL</strong>
+                </div>
+                <div>
+                    <small>CONNECTION</small>
+                    <strong>LOCAL MODE</strong>
+                </div>
+                <div>
+                    <small>CORE VERSION</small>
+                    <strong>01.0.0</strong>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <button data-module="projects">QUICK ACCESS</button>
+                <button data-module="settings">SYSTEM CONFIG</button>
+            </div>
+
+        </section>
+
+        <section class="side-panel right-panel">
+
+            <div class="panel-heading">SYSTEM MONITOR <span>03</span></div>
+
+            <div class="monitor-box">
+                <small>STORAGE SYSTEM</small>
+                <div class="monitor-value">LOCAL DATA</div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+                <small>STORAGE MODULE PENDING</small>
+            </div>
+
+            <div class="monitor-box">
+                <small>NETWORK STATUS</small>
+                <div class="network-status">
+                    <span class="online-dot"></span>
+                    <strong>LOCAL CONNECTION</strong>
+                </div>
+                <small>ONLINE SYNC NOT CONFIGURED</small>
+            </div>
+
+            <div class="panel-heading second-heading">QUICK TOOLS <span>04</span></div>
+
+            <div class="tool-grid">
+                <button data-module="notes"><span>▤</span><small>NOTES</small></button>
+                <button data-module="calendar"><span>▦</span><small>CALENDAR</small></button>
+                <button data-module="files"><span>▧</span><small>FILES</small></button>
+                <button data-module="profile"><span>◉</span><small>PROFILE</small></button>
+            </div>
+
+            <div class="mini-panel clock-panel">
+                <small>LOCAL TIME</small>
+                <strong id="clock">00:00:00</strong>
+                <small id="date">--/--/----</small>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="bottom-bar">
+        <span>WOLFVERSE CONTROL CENTER</span>
+        <span>ALL SYSTEMS // <b>STANDBY</b></span>
+        <span>DESIGNED FOR YOUR UNIVERSE</span>
+    </footer>
+
+</div>
+
+<div class="module-screen" id="module-screen">
+    <div class="module-window">
+        <div class="module-header">
+            <span id="module-label">SYSTEM MODULE</span>
+            <button id="close-module">✕ CLOSE</button>
+        </div>
+
+        <div class="module-content">
+            <span class="eyebrow">WOLFVERSE / MODULE</span>
+            <h2 id="module-title">MODULE</h2>
+            <p id="module-description"></p>
+            <div id="module-body"></div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
